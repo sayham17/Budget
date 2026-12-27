@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #111827;
+  --color-deep-navy: #1E293B;
+  --color-electric-blue: #2563EB;
+  --color-bright-blue: #3B82F6;
+  --color-fresh-mint: #34D399;
+  --color-soft-mint: #D1FAE5;
+  --color-pure-white: #FFFFFF;
+  --color-light-bg: #F8FAFC;
+  --color-soft-grey: #E2E8F0;
+  --color-muted-text: #64748B;
+  --color-warm-amber: #F59E0B;
+  --color-coral-red: #EF6461;
+
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #F1F5F9;
+  --text-primary: #111827;
+  --text-secondary: #64748B;
+  --border-color: #E2E8F0;
+}
+
+.dark {
+  --bg-page: #0B1120;
+  --bg-surface: #111827;
+  --bg-surface-alt: #1E293B;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --border-color: #1E293B;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
